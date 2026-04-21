@@ -123,9 +123,5 @@ All restaurant and menu data is stored in `data/restaurantData.js` with the foll
 
 ---
 
-## 📄 License
 
-This project is private and not licensed for public distribution.
-
----
 
