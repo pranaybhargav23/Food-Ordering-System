@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Courtify",
+    "slug": "Courtify",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "Courtify",
+    "userInterfaceStyle": "automatic",
+
+    "ios": {
+      "supportsTablet": true
+    },
+
+    "android": {
+      "package": "com.pranay.courtify"
+    },
+
+    "plugins": [
+      "expo-router"
+    ],
+
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3e5d8ae9-7515-462e-a56d-ace64cd8ba1b"
+      }
+    }
+  }
+}
